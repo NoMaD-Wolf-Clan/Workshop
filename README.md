@@ -1,10 +1,10 @@
 # NoMaD Workshop
 
-Telegram and Discord content tools, built by NoMaD. Everything runs in your browser and your files are never uploaded.
+Telegram and Discord content tools, built by NoMaD. Everything runs in your browser and your files are never uploaded. The only exception is Community Builder publishing, which sends finished stickers to Telegram when you press Publish.
 
 **Open the app:** https://nomad-wolf-clan.github.io/Workshop/
 
-No install, no account, no uploads. Open the link on a computer or phone and start creating.
+No install and no account. Open the link on a computer or phone and start creating.
 
 ## One project, every tool
 Open a video or image once. BGRemover, Upscale, GIF maker and Editor all edit the same file live, in any order, with no downloading and re-uploading in between. The project bar above the video shows every active edit. Tap a chip to jump to that tool, or ✕ to switch an edit off. Every export includes all of your edits.
@@ -37,6 +37,16 @@ Open a video or image once. BGRemover, Upscale, GIF maker and Editor all edit th
 - Frame crop by dragging a box, with Free, 9:16, 1:1, 4:5 or 16:9 locks
 - Change the aspect ratio (9:16, 1:1, 4:5, 16:9, 4:3) with bars, blurred background or fill
 - Timed captions you type, burned into the video (size and position)
+
+**Community Builder:** turn a whole collection into Telegram sticker and emoji packs.
+- Drop in a folder or many files at once: images, GIFs (animated WebP and APNG too) and videos
+- Every item is processed automatically: background removal (Auto, Always or Off), framing, Telegram sizing, encoding and a check of the actual finished file
+- Duplicates are caught, failed items can be retried, and the collection is saved on this device, so a reload can pick up where you left off
+- Drag tiles to set the pack order, and set a default emoji with per-item overrides
+- Name your packs, connect Telegram, and press **PUBLISH ALL**. It uploads, creates the packs, adds everything in order, checks the result with Telegram and gives you the share links
+- Large collections split into numbered packs automatically (120 stickers or 200 emoji per pack)
+- Download everything as a ZIP instead, if you prefer
+- Publishing needs the free NoMaD publishing server (setup guide in `publishing-server/README.md`). Processing works without it
 
 ## Export (from any tool)
 - **Short-form MP4:** 1080×1920 (9:16), H.264 16–24 Mbps, AAC 192k, for TikTok, Reels and Shorts
