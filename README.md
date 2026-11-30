@@ -45,6 +45,7 @@ Open a video or image once. BGRemover, Upscale, GIF maker and Editor all edit th
 - Drag tiles to set the pack order, and set a default emoji with per-item overrides
 - Name your packs, connect Telegram, and press **PUBLISH ALL**. It uploads, creates the packs, adds everything in order, checks the result with Telegram and gives you the share links
 - Large collections split into numbered packs automatically (120 stickers or 200 emoji per pack)
+- **Add to existing:** add new items to a pack you published earlier. Items already in it are skipped, and anything over the limit starts a numbered follow-up pack. (Telegram only lets the bot add to packs made with Community Builder.)
 - Download everything as a ZIP instead, if you prefer
 - Publishing needs the free NoMaD publishing server (setup guide in `publishing-server/README.md`). Processing works without it
 
